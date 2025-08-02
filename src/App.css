@@ -1,0 +1,22 @@
+/* Reset some default margins */
+body, html, #root, .App {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7fa;
+  color: #333;
+}
+
+/* App container */
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Optional: style h2 inside Home component */
+h2 {
+  margin-bottom: 1rem;
+  color: #222;
+}

@@ -1,0 +1,52 @@
+.home {
+  padding: 2rem;
+}
+
+.doctor-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill,minmax(250px,1fr));
+  gap: 1.5rem;
+}
+
+.doctor-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+  display: flex;
+  gap: 1rem;
+  background: white;
+  align-items: center;
+}
+
+.doctor-img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.doctor-info h3 {
+  margin: 0 0 0.25rem 0;
+}
+
+.doctor-info p {
+  margin: 0.2rem 0;
+}
+
+.availability {
+  font-weight: bold;
+}
+
+.availability.available-today {
+  color: green;
+}
+
+.availability.fully-booked {
+  color: red;
+}
+
+.availability.on-leave {
+  color: gray;
+}

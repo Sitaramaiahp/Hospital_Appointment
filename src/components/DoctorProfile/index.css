@@ -1,0 +1,23 @@
+.profile-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  text-align: center;
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+}
+
+img {
+  width: 120px;
+  border-radius: 50%;
+}
+
+.book-btn {
+  margin-top: 1rem;
+  padding: 0.7rem 1.5rem;
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+}
