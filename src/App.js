@@ -8,6 +8,7 @@ import BookAppointment from "./components/BookAppointment";
 
 import { doctorsData } from "./data/doctorsData";
 import "./App.css";
+import Footer from "./components/Footer/Footer";
 
 function App() {
   const [searchTerm, setSearchTerm] = useState("");
@@ -29,6 +30,7 @@ function App() {
           <Route path="/doctor/:id" element={<DoctorProfile doctors={doctorsData} />} />
           <Route path="/book/:id" element={<BookAppointment doctors={doctorsData} />} />
         </Routes>
+        <Footer />
       </div>
     </Router>
   );

@@ -3,8 +3,8 @@ import "./index.css";
 
 const Header = ({ searchTerm, setSearchTerm }) => (
   <header className="header">
-    <h1>Anvitha Multispeciality Hospitals</h1>
-    <input
+    <h1 className="hospital-name">Anvitha Multispeciality Hospitals</h1>
+    <input className="search-input"
       type="text"
       placeholder="Search by name or specialization"
       value={searchTerm}
