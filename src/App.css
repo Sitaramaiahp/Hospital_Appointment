@@ -15,6 +15,10 @@ body, html, #root, .App {
   flex-direction: column;
 }
 
+.main-content {
+  flex: 1;
+}
+
 /* Optional: style h2 inside Home component */
 h2 {
   margin-bottom: 1rem;

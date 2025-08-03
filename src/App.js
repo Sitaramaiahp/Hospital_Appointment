@@ -25,11 +25,13 @@ function App() {
     <Router>
       <div className="App">
         <Header searchTerm={searchTerm} setSearchTerm={setSearchTerm} />
-        <Routes>
-          <Route path="/" element={<Home doctors={filteredDoctors} />} />
-          <Route path="/doctor/:id" element={<DoctorProfile doctors={doctorsData} />} />
-          <Route path="/book/:id" element={<BookAppointment doctors={doctorsData} />} />
+        <div className="main-content">
+          <Routes>
+            <Route path="/" element={<Home doctors={filteredDoctors} />} />
+            <Route path="/doctor/:id" element={<DoctorProfile doctors={doctorsData} />} />
+            <Route path="/book/:id" element={<BookAppointment doctors={doctorsData} />} />
         </Routes>
+        </div>
         <Footer />
       </div>
     </Router>
