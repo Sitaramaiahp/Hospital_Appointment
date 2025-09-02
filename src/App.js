@@ -30,7 +30,7 @@ function App() {
             <Route path="/" element={<Home doctors={filteredDoctors} />} />
             <Route path="/doctor/:id" element={<DoctorProfile doctors={doctorsData} />} />
             <Route path="/book/:id" element={<BookAppointment doctors={doctorsData} />} />
-        </Routes>
+          </Routes>
         </div>
         <Footer />
       </div>
